@@ -7,3 +7,4 @@ Tackling an issue:
    - `[bugfix]` - For fixing a bug
    - `[ci]` - For CI related work
    - `[docs]` - For adding documentation
+   - `[test]` - For test related work
