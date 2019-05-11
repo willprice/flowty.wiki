@@ -1,5 +1,6 @@
 - [ ] Check the working dir is clean (`git clean -f -d` to nuke anything not tracked)
 - [ ] Update version number in `src/flowty/__version__.py`
+- [ ] Update `$ export FLOWTY_VERSION=x.x.x` line in `docs/source/build.rst`
 - [ ] Add changelog entry for this version in `CHANGELOG.md`
 - [ ] Pull latest docker base image
 - [ ] Build docker container
@@ -8,5 +9,5 @@
 - [ ] Tag container with `willprice/flowty:<version>`
 - [ ] Push `willprice/flowty:latest`
 - [ ] Push `willprice/flowty:<version>`
-- [ ] `git tag 'v<version>'
+- [ ] `git tag 'v<version>'`
 - [ ] `git push --tags`
