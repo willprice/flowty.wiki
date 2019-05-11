@@ -6,5 +6,5 @@ Tackling an issue:
    - `[feature]` - For adding a new feature/functionality
    - `[bugfix]` - For fixing a bug
    - `[ci]` - For CI related work
-   - `[docs]` - For adding documentation
+   - `[doc]` - For adding documentation
    - `[test]` - For test related work
